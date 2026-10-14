@@ -79,6 +79,14 @@
                                 </svg>
                             </a>
                         </li> -->
+                        <!-- <li>
+                            <a href="https://maps.app.goo.gl/6dMQqyhHiKgmrP6b7">
+                                خميس مشيط <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-box-arrow-up-right" viewBox="0 0 16 16">
+                                    <path fill-rule="evenodd" d="M8.636 3.5a.5.5 0 0 0-.5-.5H1.5A1.5 1.5 0 0 0 0 4.5v10A1.5 1.5 0 0 0 1.5 16h10a1.5 1.5 0 0 0 1.5-1.5V7.864a.5.5 0 0 0-1 0V14.5a.5.5 0 0 1-.5.5h-10a.5.5 0 0 1-.5-.5v-10a.5.5 0 0 1 .5-.5h6.636a.5.5 0 0 0 .5-.5" />
+                                    <path fill-rule="evenodd" d="M16 .5a.5.5 0 0 0-.5-.5h-5a.5.5 0 0 0 0 1h3.793L6.146 9.146a.5.5 0 1 0 .708.708L15 1.707V5.5a.5.5 0 0 0 1 0z" />
+                                </svg>
+                            </a>
+                        </li> -->
                     </ul>
 
                 </div>
@@ -184,6 +192,17 @@
                                 </a>
                             </li>
 
+                            <li>
+                                <a style="display: flex;" class="dropdown-item" href="https://cashif.cc/dashboard/my-orders">
+                                    <span style="margin-left: 16px; display: flex; align-items: center;">
+                                        <svg fill="#0000008a" width="20" height="20" focusable="false" aria-hidden="true" viewBox="0 0 24 24" data-testid="AddShoppingCartIcon">
+                                            <path d="M11 9h2V6h3V4h-3V1h-2v3H8v2h3zm-4 9c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2m10 0c-1.1 0-1.99.9-1.99 2s.89 2 1.99 2 2-.9 2-2-.9-2-2-2m-9.83-3.25.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03l3.86-7.01L19.42 4h-.01l-1.1 2-2.76 5H8.53l-.13-.27L6.16 6l-.95-2-.94-2H1v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96 0 1.1.9 2 2 2h12v-2H7.42c-.13 0-.25-.11-.25-.25"></path>
+                                        </svg>
+                                    </span>
+                                    <span>طلباتي</span>
+                                </a>
+                            </li>
+
 
                             <li><a style="display: flex;" class="dropdown-item" href="https://api.whatsapp.com/send?phone=966920019948&text=*اختر من القائمة الرئيسية*">
                                     <span style="margin-left: 16px; display: flex; align-items: center;">
@@ -195,6 +214,16 @@
                                 </a>
                             </li>
 
+                            <li>
+                                <a style="display: flex;" class="dropdown-item" href="https://cashif.cc/dashboard/partners-offers">
+                                    <span style="margin-left: 16px; display: flex; align-items: center;">
+                                        <svg fill="#0000008a" width="20" height="20" focusable="false" aria-hidden="true" viewBox="0 0 24 24" data-testid="CardGiftcardIcon">
+                                            <path d="M20 6h-2.18c.11-.31.18-.65.18-1 0-1.66-1.34-3-3-3-1.05 0-1.96.54-2.5 1.35l-.5.67-.5-.68C10.96 2.54 10.05 2 9 2 7.34 2 6 3.34 6 5c0 .35.07.69.18 1H4c-1.11 0-1.99.89-1.99 2L2 19c0 1.11.89 2 2 2h16c1.11 0 2-.89 2-2V8c0-1.11-.89-2-2-2m-5-2c.55 0 1 .45 1 1s-.45 1-1 1-1-.45-1-1 .45-1 1-1M9 4c.55 0 1 .45 1 1s-.45 1-1 1-1-.45-1-1 .45-1 1-1m11 15H4v-2h16zm0-5H4V8h5.08L7 10.83 8.62 12 11 8.76l1-1.36 1 1.36L15.38 12 17 10.83 14.92 8H20z"></path>
+                                        </svg>
+                                    </span>
+                                    <span>عروض شركائنا</span>
+                                </a>
+                            </li>
 
                             <li>
                                 <hr class="dropdown-divider">
@@ -253,21 +282,27 @@
     <!-- Start Image Carousel -->
     <div class="carousel-container" style="max-width: 1000px; margin: auto;" dir="ltr">
         <div id="carouselExampleAutoplaying" class="carousel slide" data-bs-ride="carousel" data-bs-interval="3000">
+            <?php
+            $carousel_images = range(50, 59);
+            $carousel_images = array_filter($carousel_images, function ($n) {
+                return $n !== 52;
+            });
+            $carousel_images = array_values($carousel_images); // re-index 0,1,2...
+            ?>
             <div class="carousel-indicators">
-                <?php for ($i = 50; $i <= 59; $i++): ?>
+                <?php foreach ($carousel_images as $index => $i): ?>
                     <button type="button"
                         data-bs-target="#carouselExampleAutoplaying"
-                        data-bs-slide-to="<?php echo $i - 50; ?>"
-                        class="<?php echo $i === 50 ? 'active' : ''; ?>"
-                        <?php echo $i === 50 ? 'aria-current="true"' : ''; ?>
-                        aria-label="Slide <?php echo $i - 49; ?>">
+                        data-bs-slide-to="<?php echo $index; ?>"
+                        class="<?php echo $index === 0 ? 'active' : ''; ?>"
+                        <?php echo $index === 0 ? 'aria-current="true"' : ''; ?>
+                        aria-label="Slide <?php echo $index + 1; ?>">
                     </button>
-                <?php endfor; ?>
+                <?php endforeach; ?>
             </div>
             <div class="carousel-inner">
-                <?php
-                for ($i = 50; $i <= 59; $i++):
-                    $active = $i === 50 ? 'active' : '';
+                <?php foreach ($carousel_images as $index => $i):
+                    $active = $index === 0 ? 'active' : '';
                 ?>
                     <div class="carousel-item <?php echo $active; ?>">
                         <picture>
@@ -280,16 +315,8 @@
                                 alt="Cashif Carousel <?php echo $i; ?>">
                         </picture>
                     </div>
-                <?php endfor; ?>
+                <?php endforeach; ?>
             </div>
-            <!-- <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleAutoplaying" data-bs-slide="prev">
-            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
-            <span class="visually-hidden">Previous</span>
-        </button>
-        <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleAutoplaying" data-bs-slide="next">
-            <span class="carousel-control-next-icon" aria-hidden="true"></span>
-            <span class="visually-hidden">Next</span>
-        </button> -->
         </div>
     </div>
     <!-- End Image Carousel -->
@@ -344,7 +371,7 @@
                                 <span>نقاط ومكافئات</span>
                             </li>
                         </ul>
-                        <a class="ask-now-serv mt-4 text-center" id="ask-now-btn" href="https://cashif.cc/dashboard/plans?purchaseInspection=true">أطلب الأن</a>
+                        <a class="ask-now-serv mt-4 text-center" id="ask-now-btn" href="https://cashif.cc/dashboard/prices?purchaseInspection=true">أطلب الأن</a>
                     </div>
                 </div>
 
@@ -356,7 +383,7 @@
                             </svg>
                         </div>
                         <h4>خدمة مخدوم</h4>
-                        <p>في حال وجدت سيارة للبيع في <u>الرياض، جدة، الدمام، أو القصيم</u> وأنت خارج هذه المدن، مركز كاشف يقوم بفحص شامل ودقيق للسيارة، مع تسهيل إجراءات نقل الملكية والتأمين وشحن السيارة إلى مدينتك.</p>
+                        <p>في حال وجدت سيارة للبيع في <u>الرياض، جدة، الدمام، القصيم أو خميس مشيط</u> وأنت خارج هذه المدن، مركز كاشف يقوم بفحص شامل ودقيق للسيارة، مع تسهيل إجراءات نقل الملكية والتأمين وشحن السيارة إلى مدينتك.</p>
                         <ul>
                             <li>
                                 <span><svg class="MuiSvgIcon-root MuiSvgIcon-fontSizeMedium css-119a5lz" focusable="false" aria-hidden="true" viewBox="0 0 24 24" data-testid="VerifiedUserIcon">
@@ -430,7 +457,7 @@
                                 <span>تجربة السيارة على الطريق</span>
                             </li>
                         </ul>
-                        <a href="https://cashif.cc/dashboard/plans?passengerCheck=true" class="ask-now-serv mt-4 text-center">أطلب الأن</a>
+                        <a href="https://cashif.cc/dashboard/prices?passengerCheck=true" class="ask-now-serv mt-4 text-center">أطلب الأن</a>
                     </div>
                 </div>
             </div>
@@ -583,7 +610,7 @@
                             <p>خدمة فحص الشراء</p>
                             فحص شامل لجميع أجزاء السيارة المستعملة لاكتشاف الأعطال والعيوب قبل اتخاذ قرار الشراء.
                             <p style="margin-top: 16px;">خدمة مخدوم</p>
-                            في حال وجود سيارة للبيع في الرياض، جدة، القصيم، أو الدمام وأنت خارج هذه المدن، يقوم مركز كاشف بفحص السيارة فحصًا شاملًا ودقيقًا، مع تسهيل إجراءات نقل الملكية والتأمين وشحن السيارة إلى مدينتك.
+                            في حال وجود سيارة للبيع في الرياض، جدة، القصيم، الدمام أو خميس مشيط وأنت خارج هذه المدن، يقوم مركز كاشف بفحص السيارة فحصًا شاملًا ودقيقًا، مع تسهيل إجراءات نقل الملكية والتأمين وشحن السيارة إلى مدينتك.
                             <p style="margin-top: 16px;">خدمة المسافر</p>
                             فحص مخصص قبل السفر للتأكد من جاهزية السيارة وسلامتها على الطريق، ويشمل أهم الفحوصات التي تضمن رحلة آمنة ومريحة.
                         </div>
@@ -845,6 +872,14 @@
                                     <li>
                                         <a href="https://maps.app.goo.gl/697yXkaS4o6kYsos8">
                                             جدة <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-box-arrow-up-right" viewBox="0 0 16 16">
+                                                <path fill-rule="evenodd" d="M8.636 3.5a.5.5 0 0 0-.5-.5H1.5A1.5 1.5 0 0 0 0 4.5v10A1.5 1.5 0 0 0 1.5 16h10a1.5 1.5 0 0 0 1.5-1.5V7.864a.5.5 0 0 0-1 0V14.5a.5.5 0 0 1-.5.5h-10a.5.5 0 0 1-.5-.5v-10a.5.5 0 0 1 .5-.5h6.636a.5.5 0 0 0 .5-.5" />
+                                                <path fill-rule="evenodd" d="M16 .5a.5.5 0 0 0-.5-.5h-5a.5.5 0 0 0 0 1h3.793L6.146 9.146a.5.5 0 1 0 .708.708L15 1.707V5.5a.5.5 0 0 0 1 0z" />
+                                            </svg>
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="https://maps.app.goo.gl/6dMQqyhHiKgmrP6b7">
+                                            خميس مشيط <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-box-arrow-up-right" viewBox="0 0 16 16">
                                                 <path fill-rule="evenodd" d="M8.636 3.5a.5.5 0 0 0-.5-.5H1.5A1.5 1.5 0 0 0 0 4.5v10A1.5 1.5 0 0 0 1.5 16h10a1.5 1.5 0 0 0 1.5-1.5V7.864a.5.5 0 0 0-1 0V14.5a.5.5 0 0 1-.5.5h-10a.5.5 0 0 1-.5-.5v-10a.5.5 0 0 1 .5-.5h6.636a.5.5 0 0 0 .5-.5" />
                                                 <path fill-rule="evenodd" d="M16 .5a.5.5 0 0 0-.5-.5h-5a.5.5 0 0 0 0 1h3.793L6.146 9.146a.5.5 0 1 0 .708.708L15 1.707V5.5a.5.5 0 0 0 1 0z" />
                                             </svg>

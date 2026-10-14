@@ -79,6 +79,14 @@
                                 </svg>
                             </a>
                         </li>
+                        <li>
+                            <a href="https://maps.app.goo.gl/6dMQqyhHiKgmrP6b7">
+                                Khamis Mushait <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-box-arrow-up-right" viewBox="0 0 16 16">
+                                    <path fill-rule="evenodd" d="M8.636 3.5a.5.5 0 0 0-.5-.5H1.5A1.5 1.5 0 0 0 0 4.5v10A1.5 1.5 0 0 0 1.5 16h10a1.5 1.5 0 0 0 1.5-1.5V7.864a.5.5 0 0 0-1 0V14.5a.5.5 0 0 1-.5.5h-10a.5.5 0 0 1-.5-.5v-10a.5.5 0 0 1 .5-.5h6.636a.5.5 0 0 0 .5-.5" />
+                                    <path fill-rule="evenodd" d="M16 .5a.5.5 0 0 0-.5-.5h-5a.5.5 0 0 0 0 1h3.793L6.146 9.146a.5.5 0 1 0 .708.708L15 1.707V5.5a.5.5 0 0 0 1 0z" />
+                                </svg>
+                            </a>
+                        </li>
                     </ul>
 
                 </div>
@@ -190,15 +198,39 @@
                                 </a>
                             </li>
 
+                            <li>
+                                <a style="display: flex;" class="dropdown-item" href="https://cashif.cc/dashboard/my-orders">
+                                    <span style="margin-right: 16px; display: flex; align-items: center;">
+                                        <svg fill="#0000008a" width="20" height="20" focusable="false" aria-hidden="true" viewBox="0 0 24 24" data-testid="AddShoppingCartIcon">
+                                            <path d="M11 9h2V6h3V4h-3V1h-2v3H8v2h3zm-4 9c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2m10 0c-1.1 0-1.99.9-1.99 2s.89 2 1.99 2 2-.9 2-2-.9-2-2-2m-9.83-3.25.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03l3.86-7.01L19.42 4h-.01l-1.1 2-2.76 5H8.53l-.13-.27L6.16 6l-.95-2-.94-2H1v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96 0 1.1.9 2 2 2h12v-2H7.42c-.13 0-.25-.11-.25-.25"></path>
+                                        </svg>
+                                    </span>
+                                    <span>My orders</span>
+                                </a>
+                            </li>
 
-                            <li><a style="display: flex;" class="dropdown-item" href="https://api.whatsapp.com/send?phone=966920019948&text=*Select from the main menu*">
+
+                            <li>
+                                <a style="display: flex;" class="dropdown-item" href="https://api.whatsapp.com/send?phone=966920019948&text=*Select from the main menu*">
                                     <span style="margin-right: 16px; display: flex; align-items: center;">
                                         <svg fill="#0000008a" width="20" height="20" focusable="false" aria-hidden="true" viewBox="0 0 24 24">
                                             <path d="M16.75 13.96c.25.13.41.2.46.3.06.11.04.61-.21 1.18-.2.56-1.24 1.1-1.7 1.12-.46.02-.47.36-2.96-.73-2.49-1.09-3.99-3.75-4.11-3.92-.12-.17-.96-1.38-.92-2.61.05-1.22.69-1.8.95-2.04.24-.26.51-.29.68-.26h.47c.15 0 .36-.06.55.45l.69 1.87c.06.13.1.28.01.44l-.27.41-.39.42c-.12.12-.26.25-.12.5.12.26.62 1.09 1.32 1.78.91.88 1.71 1.17 1.95 1.3.24.14.39.12.54-.04l.81-.94c.19-.25.35-.19.58-.11l1.67.88M12 2a10 10 0 0 1 10 10 10 10 0 0 1-10 10c-1.97 0-3.8-.57-5.35-1.55L2 22l1.55-4.65A9.969 9.969 0 0 1 2 12 10 10 0 0 1 12 2m0 2a8 8 0 0 0-8 8c0 1.72.54 3.31 1.46 4.61L4.5 19.5l2.89-.96A7.95 7.95 0 0 0 12 20a8 8 0 0 0 8-8 8 8 0 0 0-8-8z"></path>
                                         </svg>
                                     </span>
                                     <span>Contact us</span>
-                                </a></li>
+                                </a>
+                            </li>
+
+                            <li>
+                                <a style="display: flex;" class="dropdown-item" href="https://cashif.cc/dashboard/partners-offers">
+                                    <span style="margin-right: 16px; display: flex; align-items: center;">
+                                        <svg fill="#0000008a" width="20" height="20" focusable="false" aria-hidden="true" viewBox="0 0 24 24" data-testid="CardGiftcardIcon">
+                                            <path d="M20 6h-2.18c.11-.31.18-.65.18-1 0-1.66-1.34-3-3-3-1.05 0-1.96.54-2.5 1.35l-.5.67-.5-.68C10.96 2.54 10.05 2 9 2 7.34 2 6 3.34 6 5c0 .35.07.69.18 1H4c-1.11 0-1.99.89-1.99 2L2 19c0 1.11.89 2 2 2h16c1.11 0 2-.89 2-2V8c0-1.11-.89-2-2-2m-5-2c.55 0 1 .45 1 1s-.45 1-1 1-1-.45-1-1 .45-1 1-1M9 4c.55 0 1 .45 1 1s-.45 1-1 1-1-.45-1-1 .45-1 1-1m11 15H4v-2h16zm0-5H4V8h5.08L7 10.83 8.62 12 11 8.76l1-1.36 1 1.36L15.38 12 17 10.83 14.92 8H20z"></path>
+                                        </svg>
+                                    </span>
+                                    <span>Our partners' offers</span>
+                                </a>
+                            </li>
 
                             <li>
                                 <hr class="dropdown-divider">
@@ -255,21 +287,27 @@
     <!-- Start Image Carousel -->
     <div class="carousel-container" style="max-width: 1000px; margin: auto;" dir="ltr">
         <div id="carouselExampleAutoplaying" class="carousel slide" data-bs-ride="carousel" data-bs-interval="3000">
+            <?php
+            $carousel_images = range(50, 59);
+            $carousel_images = array_filter($carousel_images, function ($n) {
+                return $n !== 52;
+            });
+            $carousel_images = array_values($carousel_images);
+            ?>
             <div class="carousel-indicators">
-                <?php for ($i = 50; $i <= 59; $i++): ?>
+                <?php foreach ($carousel_images as $index => $i): ?>
                     <button type="button"
                         data-bs-target="#carouselExampleAutoplaying"
-                        data-bs-slide-to="<?php echo $i - 50; ?>"
-                        class="<?php echo $i === 50 ? 'active' : ''; ?>"
-                        <?php echo $i === 50 ? 'aria-current="true"' : ''; ?>
-                        aria-label="Slide <?php echo $i - 49; ?>">
+                        data-bs-slide-to="<?php echo $index; ?>"
+                        class="<?php echo $index === 0 ? 'active' : ''; ?>"
+                        <?php echo $index === 0 ? 'aria-current="true"' : ''; ?>
+                        aria-label="Slide <?php echo $index + 1; ?>">
                     </button>
-                <?php endfor; ?>
+                <?php endforeach; ?>
             </div>
             <div class="carousel-inner">
-                <?php
-                for ($i = 50; $i <= 59; $i++):
-                    $active = $i === 50 ? 'active' : '';
+                <?php foreach ($carousel_images as $index => $i):
+                    $active = $index === 0 ? 'active' : '';
                 ?>
                     <div class="carousel-item <?php echo $active; ?>">
                         <picture>
@@ -282,16 +320,9 @@
                                 alt="Cashif Carousel <?php echo $i; ?>">
                         </picture>
                     </div>
-                <?php endfor; ?>
+                <?php endforeach; ?>
             </div>
-            <!-- <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleAutoplaying" data-bs-slide="prev">
-            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
-            <span class="visually-hidden">Previous</span>
-        </button>
-        <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleAutoplaying" data-bs-slide="next">
-            <span class="carousel-control-next-icon" aria-hidden="true"></span>
-            <span class="visually-hidden">Next</span>
-        </button> -->
+            <!-- prev/next buttons commented out as in original -->
         </div>
     </div>
     <!-- End Image Carousel -->
@@ -344,7 +375,7 @@
                                 <span>Points and rewards</span>
                             </li>
                         </ul>
-                        <a class="ask-now-serv mt-4 text-center" id="ask-now-btn" href="https://cashif.cc/dashboard/plans?purchaseInspection=true">Order now</a>
+                        <a class="ask-now-serv mt-4 text-center" id="ask-now-btn" href="https://cashif.cc/dashboard/prices?purchaseInspection=true">Order now</a>
                     </div>
                 </div>
 
@@ -356,7 +387,7 @@
                             </svg>
                         </div>
                         <h4>Makhdoom Check</h4>
-                        <p>If you find a car for sale in <u>Riyadh, Jeddah, Dammam, or Al-Qassim</u> and you are outside these cities, Khashef Center will conduct a comprehensive and accurate vehicle inspection, while facilitating ownership transfer, insurance, and shipping the car to your city.</p>
+                        <p>If you find a car for sale in <u>Riyadh, Jeddah, Dammam, Al-Qassim or Khamis Mushait</u> and you are outside these cities, Khashef Center will conduct a comprehensive and accurate vehicle inspection, while facilitating ownership transfer, insurance, and shipping the car to your city.</p>
                         <ul>
                             <li>
                                 <span><svg class="MuiSvgIcon-root MuiSvgIcon-fontSizeMedium css-119a5lz" focusable="false" aria-hidden="true" viewBox="0 0 24 24" data-testid="VerifiedUserIcon">
@@ -430,7 +461,7 @@
                                 <span>Road test for the vehicle</span>
                             </li>
                         </ul>
-                        <a href="https://cashif.cc/dashboard/plans?passengerCheck=true" class="ask-now-serv mt-4 text-center">Order Now</a>
+                        <a href="https://cashif.cc/dashboard/prices?passengerCheck=true" class="ask-now-serv mt-4 text-center">Order Now</a>
                     </div>
                 </div>
             </div>
@@ -582,7 +613,7 @@
                             <p>Purchase Inspection Service</p>
                             A comprehensive inspection of all parts of a used car to detect faults and defects before making a purchase decision.
                             <p style="margin-top: 16px;">Proxy Purchase Service</p>
-                            If you have a car for sale in Riyadh, Jeddah, Qassim, or Dammam and you are outside these cities, Cashif center performs a comprehensive and accurate inspection of the car, while facilitating ownership transfer procedures, insurance, and shipping the car to your city.
+                            If you have a car for sale in Riyadh, Jeddah, Qassim, Dammam or Khamis Mushait and you are outside these cities, Cashif center performs a comprehensive and accurate inspection of the car, while facilitating ownership transfer procedures, insurance, and shipping the car to your city.
                             <p style="margin-top: 16px;">Pre-Travel Service</p>
                             A specialized inspection before travel to ensure the car's roadworthiness and safety, covering the most important checks to guarantee a safe and comfortable trip.
                         </div>
@@ -844,6 +875,14 @@
                                     <li>
                                         <a href="https://maps.app.goo.gl/697yXkaS4o6kYsos8">
                                             Jeddah <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-box-arrow-up-right" viewBox="0 0 16 16">
+                                                <path fill-rule="evenodd" d="M8.636 3.5a.5.5 0 0 0-.5-.5H1.5A1.5 1.5 0 0 0 0 4.5v10A1.5 1.5 0 0 0 1.5 16h10a1.5 1.5 0 0 0 1.5-1.5V7.864a.5.5 0 0 0-1 0V14.5a.5.5 0 0 1-.5.5h-10a.5.5 0 0 1-.5-.5v-10a.5.5 0 0 1 .5-.5h6.636a.5.5 0 0 0 .5-.5" />
+                                                <path fill-rule="evenodd" d="M16 .5a.5.5 0 0 0-.5-.5h-5a.5.5 0 0 0 0 1h3.793L6.146 9.146a.5.5 0 1 0 .708.708L15 1.707V5.5a.5.5 0 0 0 1 0z" />
+                                            </svg>
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="https://maps.app.goo.gl/6dMQqyhHiKgmrP6b7">
+                                            Khamis Mushait <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-box-arrow-up-right" viewBox="0 0 16 16">
                                                 <path fill-rule="evenodd" d="M8.636 3.5a.5.5 0 0 0-.5-.5H1.5A1.5 1.5 0 0 0 0 4.5v10A1.5 1.5 0 0 0 1.5 16h10a1.5 1.5 0 0 0 1.5-1.5V7.864a.5.5 0 0 0-1 0V14.5a.5.5 0 0 1-.5.5h-10a.5.5 0 0 1-.5-.5v-10a.5.5 0 0 1 .5-.5h6.636a.5.5 0 0 0 .5-.5" />
                                                 <path fill-rule="evenodd" d="M16 .5a.5.5 0 0 0-.5-.5h-5a.5.5 0 0 0 0 1h3.793L6.146 9.146a.5.5 0 1 0 .708.708L15 1.707V5.5a.5.5 0 0 0 1 0z" />
                                             </svg>

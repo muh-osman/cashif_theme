@@ -90,12 +90,12 @@ const logout = document.getElementById("logout");
 
 if (getCookie("auth")) {
   // Find the SVG element and change it
-  const svgElement = document.querySelector(".unset-three-dot-button");
+  // const svgElement = document.querySelector(".unset-three-dot-button");
 
-  if (svgElement) {
-    // Replace with your user SVG
-    svgElement.innerHTML = `<svg fill="#fff" width="44" height="44" focusable="false" aria-hidden="true" viewBox="0 0 24 24" data-testid="AccountCircleIcon"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2m0 4c1.93 0 3.5 1.57 3.5 3.5S13.93 13 12 13s-3.5-1.57-3.5-3.5S10.07 6 12 6m0 14c-2.03 0-4.43-.82-6.14-2.88C7.55 15.8 9.68 15 12 15s4.45.8 6.14 2.12C16.43 19.18 14.03 20 12 20"></path></svg>`;
-  }
+  // if (svgElement) {
+  //   // Replace with your user SVG
+  //   svgElement.innerHTML = `<svg fill="#fff" width="44" height="44" focusable="false" aria-hidden="true" viewBox="0 0 24 24" data-testid="AccountCircleIcon"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2m0 4c1.93 0 3.5 1.57 3.5 3.5S13.93 13 12 13s-3.5-1.57-3.5-3.5S10.07 6 12 6m0 14c-2.03 0-4.43-.82-6.14-2.88C7.55 15.8 9.68 15 12 15s4.45.8 6.14 2.12C16.43 19.18 14.03 20 12 20"></path></svg>`;
+  // }
   login.style.display = "none";
   login2.style.display = "none";
   logout.style.display = "block";
@@ -107,24 +107,24 @@ if (getCookie("auth")) {
 
 //
 // Function to track visitor information
-function trackVisitor() {
-  // Make POST request to track visitor
-  fetch(`${FETCH_PRICES_API}/api/visitors/track`, {
-    method: "POST",
-  })
-    .then((response) => {
-      if (!response.ok) {
-        throw new Error("Network response was not ok");
-      }
-      return response.json();
-    })
-    .then((data) => {
-      // console.log("Visitor tracked successfully:", data);
-    })
-    .catch((error) => {
-      console.error("Error tracking visitor:", error);
-    });
-}
+// function trackVisitor() {
+//   // Make POST request to track visitor
+//   fetch(`${FETCH_PRICES_API}/api/visitors/track`, {
+//     method: "POST",
+//   })
+//     .then((response) => {
+//       if (!response.ok) {
+//         throw new Error("Network response was not ok");
+//       }
+//       return response.json();
+//     })
+//     .then((data) => {
+//       // console.log("Visitor tracked successfully:", data);
+//     })
+//     .catch((error) => {
+//       console.error("Error tracking visitor:", error);
+//     });
+// }
 
-// Call the function when the page loads
-document.addEventListener("DOMContentLoaded", trackVisitor);
+// // Call the function when the page loads
+// document.addEventListener("DOMContentLoaded", trackVisitor);
