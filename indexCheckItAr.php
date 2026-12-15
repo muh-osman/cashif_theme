@@ -121,7 +121,7 @@
         <div class="container p-0">
             <div class="intro-content">
                 <div class="logo-img" style="margin-bottom: 16px;" data-aos="fade-up" data-aos-duration="500" data-aos-delay="200">
-                    <a href="https://cashif.cc/">
+                    <a href="https://cashif.com/">
                         <img src=<?php echo get_template_directory_uri() . '/assets/images/logo.webp' ?> alt="Cashif logo" />
                     </a>
                 </div>
@@ -138,11 +138,11 @@
                 </div>
 
                 <div class="hero-btn-container">
-                    <a href="https://cashif.cc/dashboard/prices?checkit=true" class="discount-bttn" id="discountBttn" data-aos="fade-up" data-aos-duration="500" data-aos-delay="100">
+                    <a href="https://cashif.com/dashboard/prices?checkit=true" class="discount-bttn" id="discountBttn" data-aos="fade-up" data-aos-duration="500" data-aos-delay="100">
                         اطلب الخدمة الآن
                     </a>
 
-                    <!-- <a href="https://cashif.cc/dashboard/static-plans?checkit=true" class="discount-bttn" id="discountBttn" data-aos="fade-up" data-aos-duration="500" data-aos-delay="100">
+                    <!-- <a href="https://cashif.com/dashboard/static-plans?checkit=true" class="discount-bttn" id="discountBttn" data-aos="fade-up" data-aos-duration="500" data-aos-delay="100">
                         اطلب الخدمة الآن
                     </a> -->
                 </div>
@@ -151,7 +151,7 @@
                     <div>
                         <a
                             style="color: #fef8fb; font-size: 16px; padding: 6px 12px; display: inline-flex; justify-content: center; align-items: center; border-radius: 50px; transition: 0.2s; border: 1px solid #fef8fb;"
-                            href="https://cashif.cc/dashboard/login">
+                            href="https://cashif.com/dashboard/login">
                             <span>دخول</span>
                             <span style="margin-right: 8px; display: flex; align-items: center;">
                                 <svg fill="#fef8fb" width="20" height="20" focusable="false" aria-hidden="true" viewBox="0 0 24 24" data-testid="LoginIcon">
@@ -172,7 +172,7 @@
                         </button>
                         <ul class="dropdown-menu unset-three-dot-ul">
                             <li>
-                                <a style="display: flex;" class="dropdown-item" href="https://cashif.cc/check-it/en/">
+                                <a style="display: flex;" class="dropdown-item" href="https://cashif.com/check-it/en/">
                                     <span style="margin-left: 16px; display: flex; align-items: center;">
                                         <svg fill="#0000008a" width="20" height="20" focusable="false" aria-hidden="true" viewBox="0 0 24 24" data-testid="TranslateIcon">
                                             <path d="m12.87 15.07-2.54-2.51.03-.03c1.74-1.94 2.98-4.17 3.71-6.53H17V4h-7V2H8v2H1v1.99h11.17C11.5 7.92 10.44 9.75 9 11.35 8.07 10.32 7.3 9.19 6.69 8h-2c.73 1.63 1.73 3.17 2.98 4.56l-5.09 5.02L4 19l5-5 3.11 3.11zM18.5 10h-2L12 22h2l1.12-3h4.75L21 22h2zm-2.62 7 1.62-4.33L19.12 17z"></path>
@@ -182,7 +182,7 @@
                                 </a>
                             </li>
                             <li>
-                                <a style="display: flex;" class="dropdown-item" href="https://cashif.cc/dashboard/contact">
+                                <a style="display: flex;" class="dropdown-item" href="https://cashif.com/dashboard/contact">
                                     <span style="margin-left: 16px; display: flex; align-items: center;">
                                         <svg fill="#0000008a" width="20" height="20" focusable="false" aria-hidden="true" viewBox="0 0 24 24">
                                             <path d="M20 4H4v2h16zm1 10v-2l-1-5H4l-1 5v2h1v6h10v-6h4v6h2v-6zm-9 4H6v-4h6z"></path>
@@ -204,7 +204,7 @@
                             </li>
 
                             <li>
-                                <a style="display: flex;" class="dropdown-item" href="https://cashif.cc/dashboard/my-orders">
+                                <a style="display: flex;" class="dropdown-item" href="https://cashif.com/dashboard/my-orders">
                                     <span style="margin-left: 16px; display: flex; align-items: center;">
                                         <svg fill="#0000008a" width="20" height="20" focusable="false" aria-hidden="true" viewBox="0 0 24 24" data-testid="AddShoppingCartIcon">
                                             <path d="M11 9h2V6h3V4h-3V1h-2v3H8v2h3zm-4 9c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2m10 0c-1.1 0-1.99.9-1.99 2s.89 2 1.99 2 2-.9 2-2-.9-2-2-2m-9.83-3.25.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03l3.86-7.01L19.42 4h-.01l-1.1 2-2.76 5H8.53l-.13-.27L6.16 6l-.95-2-.94-2H1v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96 0 1.1.9 2 2 2h12v-2H7.42c-.13 0-.25-.11-.25-.25"></path>
@@ -215,10 +215,10 @@
                             </li>
 
                             <li>
-                                <a style="display: flex;" class="dropdown-item" href="https://api.whatsapp.com/send?phone=966920019948&text=*اختر من القائمة الرئيسية*">
+                                <a style="display: flex;" class="dropdown-item" href="tel:920019948">
                                     <span style="margin-left: 16px; display: flex; align-items: center;">
                                         <svg fill="#0000008a" width="20" height="20" focusable="false" aria-hidden="true" viewBox="0 0 24 24">
-                                            <path d="M16.75 13.96c.25.13.41.2.46.3.06.11.04.61-.21 1.18-.2.56-1.24 1.1-1.7 1.12-.46.02-.47.36-2.96-.73-2.49-1.09-3.99-3.75-4.11-3.92-.12-.17-.96-1.38-.92-2.61.05-1.22.69-1.8.95-2.04.24-.26.51-.29.68-.26h.47c.15 0 .36-.06.55.45l.69 1.87c.06.13.1.28.01.44l-.27.41-.39.42c-.12.12-.26.25-.12.5.12.26.62 1.09 1.32 1.78.91.88 1.71 1.17 1.95 1.3.24.14.39.12.54-.04l.81-.94c.19-.25.35-.19.58-.11l1.67.88M12 2a10 10 0 0 1 10 10 10 10 0 0 1-10 10c-1.97 0-3.8-.57-5.35-1.55L2 22l1.55-4.65A9.969 9.969 0 0 1 2 12 10 10 0 0 1 12 2m0 2a8 8 0 0 0-8 8c0 1.72.54 3.31 1.46 4.61L4.5 19.5l2.89-.96A7.95 7.95 0 0 0 12 20a8 8 0 0 0 8-8 8 8 0 0 0-8-8z"></path>
+                                            <path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02z"></path>
                                         </svg>
                                     </span>
                                     <span>اتصل بنا</span>
@@ -226,7 +226,7 @@
                             </li>
 
                             <li>
-                                <a style="display: flex;" class="dropdown-item" href="https://cashif.cc/dashboard/partners-offers">
+                                <a style="display: flex;" class="dropdown-item" href="https://cashif.com/dashboard/partners-offers">
                                     <span style="margin-left: 16px; display: flex; align-items: center;">
                                         <svg fill="#0000008a" width="20" height="20" focusable="false" aria-hidden="true" viewBox="0 0 24 24" data-testid="CardGiftcardIcon">
                                             <path d="M20 6h-2.18c.11-.31.18-.65.18-1 0-1.66-1.34-3-3-3-1.05 0-1.96.54-2.5 1.35l-.5.67-.5-.68C10.96 2.54 10.05 2 9 2 7.34 2 6 3.34 6 5c0 .35.07.69.18 1H4c-1.11 0-1.99.89-1.99 2L2 19c0 1.11.89 2 2 2h16c1.11 0 2-.89 2-2V8c0-1.11-.89-2-2-2m-5-2c.55 0 1 .45 1 1s-.45 1-1 1-1-.45-1-1 .45-1 1-1M9 4c.55 0 1 .45 1 1s-.45 1-1 1-1-.45-1-1 .45-1 1-1m11 15H4v-2h16zm0-5H4V8h5.08L7 10.83 8.62 12 11 8.76l1-1.36 1 1.36L15.38 12 17 10.83 14.92 8H20z"></path>
@@ -241,7 +241,7 @@
                             </li>
 
                             <li id="login">
-                                <a style="display: flex;" class="dropdown-item" href="https://cashif.cc/dashboard/login">
+                                <a style="display: flex;" class="dropdown-item" href="https://cashif.com/dashboard/login">
                                     <span style="margin-left: 16px; display: flex; align-items: center;">
                                         <svg fill="#0000008a" width="20" height="20" focusable="false" aria-hidden="true" viewBox="0 0 24 24" data-testid="LoginIcon">
                                             <path d="M11 7 9.6 8.4l2.6 2.6H2v2h10.2l-2.6 2.6L11 17l5-5zm9 12h-8v2h8c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2h-8v2h8z"></path>
@@ -252,7 +252,7 @@
                             </li>
 
                             <li id="logout">
-                                <a style="display: flex;" class="dropdown-item" href="https://cashif.cc/dashboard/logout">
+                                <a style="display: flex;" class="dropdown-item" href="https://cashif.com/dashboard/logout">
                                     <span style="margin-left: 16px; display: flex; align-items: center;">
                                         <svg fill="#0000008a" width="20" height="20" focusable="false" aria-hidden="true" viewBox="0 0 24 24" data-testid="LogoutIcon">
                                             <path d="m17 7-1.41 1.41L18.17 11H8v2h10.17l-2.58 2.58L17 17l5-5zM4 5h8V3H4c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h8v-2H4z"></path>
@@ -335,7 +335,7 @@
                     </div>
                     <div>
                         <h3>التقرير المفصل</h3>
-                        <h6>يمكنك تحميل تقرير الفحص عبر <a id="ask-now-btn" href="https://cashif.cc/dashboard/reports">موقعنا الإلكتروني</a> والاطلاع على حالة السيارة الفعلية</h6>
+                        <h6>يمكنك تحميل تقرير الفحص عبر <a id="ask-now-btn" href="https://cashif.com/dashboard/reports">موقعنا الإلكتروني</a> والاطلاع على حالة السيارة الفعلية</h6>
                     </div>
                 </div>
 
@@ -383,7 +383,7 @@
                 <ol style="padding-right: 18px;">
                     <li>بعد طلب الخدمة سيصلك رقم الحجز, قم بإرساله لصاحب السيارة</li>
                     <li>اطلب من صاحب السيارة التوجه الى الفرع المحدد</li>
-                    <li>بعد الانتهاء من الفحص، يتم إرفاق تقرير الفحص عبر الواتساب و<a id="ask-now-btn" href="https://cashif.cc/dashboard/reports">الموقع الالكتروني</a></li>
+                    <li>بعد الانتهاء من الفحص، يتم إرفاق تقرير الفحص عبر الواتساب و<a id="ask-now-btn" href="https://cashif.com/dashboard/reports">الموقع الالكتروني</a></li>
                     <li>ملاحظة: يظهر التقرير فقط للرقم المسجل أثناء الدفع، ولن يتم عرض التقرير على صاحب السيارة (البائع).</li>
                 </ol>
                 <div class="steps-img-box">
@@ -629,7 +629,7 @@
 
 
             <div class="hero-btn-container">
-                <a href="https://cashif.cc/dashboard/prices?checkit=true" class="discount-bttn" id="discountBttnTwo">
+                <a href="https://cashif.com/dashboard/prices?checkit=true" class="discount-bttn" id="discountBttnTwo">
                     أطلب الأن
                 </a>
             </div>
@@ -811,14 +811,14 @@
                                 <h4>خدمات كاشف</h4>
                                 <ul>
                                     <li>
-                                        <a href="https://cashif.cc/#inspection-before-buying">فحص ما قبل الشراء</a>
+                                        <a href="https://cashif.com/#inspection-before-buying">فحص ما قبل الشراء</a>
                                     </li>
 
                                     <li>
                                         <a href="#">خدمة مخدوم</a>
                                     </li>
                                     <li>
-                                        <a href="https://cashif.cc/#passnger-check">فحص المسافر</a>
+                                        <a href="https://cashif.com/#passnger-check">فحص المسافر</a>
                                     </li>
                                 </ul>
                             </div>
@@ -830,11 +830,11 @@
                                 <ul>
 
                                     <li>
-                                        <a href="https://cashif.cc/terms-and-privacy-policy/">الأحكام والخصوصية</a>
+                                        <a href="https://cashif.com/terms-and-privacy-policy/">الأحكام والخصوصية</a>
                                     </li>
 
                                     <li>
-                                        <a href="https://cashif.cc/return-policy/">الاسترجاع والاستبدال</a>
+                                        <a href="https://cashif.com/return-policy/">الاسترجاع والاستبدال</a>
                                     </li>
 
                                     <li>
@@ -915,7 +915,7 @@
 
 
     <!--Start gift icon section-->
-    <!-- <a id="whatsapp-btn" aria-label="WhatsApp Customer Service" class="sticky-icon gift-icon" href="https://cashif.cc/dashboard/1">
+    <!-- <a id="whatsapp-btn" aria-label="WhatsApp Customer Service" class="sticky-icon gift-icon" href="https://cashif.com/dashboard/1">
         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" style="fill: rgb(211, 48, 48); width: 36px; height: 36px;">
             <path d="M321.5 68.8C329.1 55.9 342.9 48 357.8 48l2.2 0c22.1 0 40 17.9 40 40s-17.9 40-40 40l-73.3 0 34.8-59.2zm-131 0l34.8 59.2-73.3 0c-22.1 0-40-17.9-40-40s17.9-40 40-40l2.2 0c14.9 0 28.8 7.9 36.3 20.8zm89.6-24.3l-24.1 41-24.1-41C215.7 16.9 186.1 0 154.2 0L152 0c-48.6 0-88 39.4-88 88 0 14.4 3.5 28 9.6 40L32 128c-17.7 0-32 14.3-32 32l0 32c0 17.7 14.3 32 32 32l448 0c17.7 0 32-14.3 32-32l0-32c0-17.7-14.3-32-32-32l-41.6 0c6.1-12 9.6-25.6 9.6-40 0-48.6-39.4-88-88-88l-2.2 0c-31.9 0-61.5 16.9-77.7 44.4zM480 272l-200 0 0 208 136 0c35.3 0 64-28.7 64-64l0-144zm-248 0l-200 0 0 144c0 35.3 28.7 64 64 64l136 0 0-208z"></path>
         </svg>
@@ -927,7 +927,7 @@
         <div class="navigation">
             <ul>
                 <li class="list" aria-label="حجز موعد" title="حجز موعد">
-                    <a href="https://cashif.cc/dashboard/booking">
+                    <a href="https://cashif.com/dashboard/booking">
                         <span class="icon">
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512">
                                 <path d="M128 0c17.7 0 32 14.3 32 32l0 32 128 0 0-32c0-17.7 14.3-32 32-32s32 14.3 32 32l0 32 48 0c26.5 0 48 21.5 48 48l0 48L0 160l0-48C0 85.5 21.5 64 48 64l48 0 0-32c0-17.7 14.3-32 32-32zM0 192l448 0 0 272c0 26.5-21.5 48-48 48L48 512c-26.5 0-48-21.5-48-48L0 192zm64 80l0 32c0 8.8 7.2 16 16 16l32 0c8.8 0 16-7.2 16-16l0-32c0-8.8-7.2-16-16-16l-32 0c-8.8 0-16 7.2-16 16zm128 0l0 32c0 8.8 7.2 16 16 16l32 0c8.8 0 16-7.2 16-16l0-32c0-8.8-7.2-16-16-16l-32 0c-8.8 0-16 7.2-16 16zm144-16c-8.8 0-16 7.2-16 16l0 32c0 8.8 7.2 16 16 16l32 0c8.8 0 16-7.2 16-16l0-32c0-8.8-7.2-16-16-16l-32 0zM64 400l0 32c0 8.8 7.2 16 16 16l32 0c8.8 0 16-7.2 16-16l0-32c0-8.8-7.2-16-16-16l-32 0c-8.8 0-16 7.2-16 16zm144-16c-8.8 0-16 7.2-16 16l0 32c0 8.8 7.2 16 16 16l32 0c8.8 0 16-7.2 16-16l0-32c0-8.8-7.2-16-16-16l-32 0zm112 16l0 32c0 8.8 7.2 16 16 16l32 0c8.8 0 16-7.2 16-16l0-32c0-8.8-7.2-16-16-16l-32 0c-8.8 0-16 7.2-16 16z" />
@@ -938,7 +938,7 @@
                 </li>
 
                 <li class="list search-in-mob-nav" id="search-in-mob-nav" aria-label="الأسعار" title="الأسعار">
-                    <a href="https://cashif.cc/dashboard/prices" class="search-icon-nav-mob-link">
+                    <a href="https://cashif.com/dashboard/prices" class="search-icon-nav-mob-link">
                         <span class="icon">
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
                                 <path d="M320 96L192 96 144.6 24.9C137.5 14.2 145.1 0 157.9 0L354.1 0c12.8 0 20.4 14.2 13.3 24.9L320 96zM192 128l128 0c3.8 2.5 8.1 5.3 13 8.4C389.7 172.7 512 250.9 512 416c0 53-43 96-96 96L96 512c-53 0-96-43-96-96C0 250.9 122.3 172.7 179 136.4c0 0 0 0 0 0s0 0 0 0c4.8-3.1 9.2-5.9 13-8.4zm84 88c0-11-9-20-20-20s-20 9-20 20l0 14c-7.6 1.7-15.2 4.4-22.2 8.5c-13.9 8.3-25.9 22.8-25.8 43.9c.1 20.3 12 33.1 24.7 40.7c11 6.6 24.7 10.8 35.6 14l1.7 .5c12.6 3.8 21.8 6.8 28 10.7c5.1 3.2 5.8 5.4 5.9 8.2c.1 5-1.8 8-5.9 10.5c-5 3.1-12.9 5-21.4 4.7c-11.1-.4-21.5-3.9-35.1-8.5c-2.3-.8-4.7-1.6-7.2-2.4c-10.5-3.5-21.8 2.2-25.3 12.6s2.2 21.8 12.6 25.3c1.9 .6 4 1.3 6.1 2.1c0 0 0 0 0 0s0 0 0 0c8.3 2.9 17.9 6.2 28.2 8.4l0 14.6c0 11 9 20 20 20s20-9 20-20l0-13.8c8-1.7 16-4.5 23.2-9c14.3-8.9 25.1-24.1 24.8-45c-.3-20.3-11.7-33.4-24.6-41.6c-11.5-7.2-25.9-11.6-37.1-15c0 0 0 0 0 0l-.7-.2c-12.8-3.9-21.9-6.7-28.3-10.5c-5.2-3.1-5.3-4.9-5.3-6.7c0-3.7 1.4-6.5 6.2-9.3c5.4-3.2 13.6-5.1 21.5-5c9.6 .1 20.2 2.2 31.2 5.2c10.7 2.8 21.6-3.5 24.5-14.2s-3.5-21.6-14.2-24.5c-6.5-1.7-13.7-3.4-21.1-4.7l0-13.9z" />
@@ -949,7 +949,7 @@
                 </li>
 
                 <li class="list act" id="home-nav" aria-label="الرئيسية" title="الرئيسية">
-                    <a href="https://cashif.cc/">
+                    <a href="https://cashif.com/">
                         <span class="icon">
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512">
                                 <path d="M575.8 255.5c0 18-15 32.1-32 32.1l-32 0 .7 160.2c0 2.7-.2 5.4-.5 8.1l0 16.2c0 22.1-17.9 40-40 40l-16 0c-1.1 0-2.2 0-3.3-.1c-1.4 .1-2.8 .1-4.2 .1L416 512l-24 0c-22.1 0-40-17.9-40-40l0-24 0-64c0-17.7-14.3-32-32-32l-64 0c-17.7 0-32 14.3-32 32l0 64 0 24c0 22.1-17.9 40-40 40l-24 0-31.9 0c-1.5 0-3-.1-4.5-.2c-1.2 .1-2.4 .2-3.6 .2l-16 0c-22.1 0-40-17.9-40-40l0-112c0-.9 0-1.9 .1-2.8l0-69.7-32 0c-18 0-32-14-32-32.1c0-9 3-17 10-24L266.4 8c7-7 15-8 22-8s15 2 21 7L564.8 231.5c8 7 12 15 11 24z" />
@@ -960,7 +960,7 @@
                 </li>
 
                 <li id="report-nav" class="list category-btn-in-mob-nav" aria-label="تقاريري" title="تقاريري">
-                    <a href="https://cashif.cc/dashboard/reports">
+                    <a href="https://cashif.com/dashboard/reports">
                         <span class="icon">
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 512">
                                 <path d="M64 0C28.7 0 0 28.7 0 64L0 448c0 35.3 28.7 64 64 64l256 0c35.3 0 64-28.7 64-64l0-288-128 0c-17.7 0-32-14.3-32-32L224 0 64 0zM256 0l0 128 128 0L256 0zM112 256l160 0c8.8 0 16 7.2 16 16s-7.2 16-16 16l-160 0c-8.8 0-16-7.2-16-16s7.2-16 16-16zm0 64l160 0c8.8 0 16 7.2 16 16s-7.2 16-16 16l-160 0c-8.8 0-16-7.2-16-16s7.2-16 16-16zm0 64l160 0c8.8 0 16 7.2 16 16s-7.2 16-16 16l-160 0c-8.8 0-16-7.2-16-16s7.2-16 16-16z" />
@@ -971,7 +971,7 @@
                 </li>
 
                 <li class="list" aria-label="فالك" title="فالك">
-                    <a href="https://cashif.cc/dashboard/falak/marketer">
+                    <a href="https://cashif.com/dashboard/falak/marketer">
                         <span class="icon">
                             <svg
                                 style="width: 44px; transform: translateY(2px);"

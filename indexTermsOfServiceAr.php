@@ -6,7 +6,7 @@
 
     <header>
         <div class="image-box">
-            <a href="https://cashif.cc/">
+            <a href="https://cashif.com/">
                 <img src=<?php echo get_template_directory_uri() . '/assets/images/logo.webp' ?> alt="Cashif logo" />
             </a>
         </div>

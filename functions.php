@@ -18,7 +18,7 @@ function wpdocs_cashif_theme_scripts()
     $current_url = $_SERVER['REQUEST_URI'];
 
     // Define an array of styles to enqueue based on URL patterns
-    //  ex: https://cashif.cc/check-it/receipt/en/?plan=Basic&model=Camry&price=430 => en-receipt-page-style.css
+    //  ex: https://cashif.com/check-it/receipt/en/?plan=Basic&model=Camry&price=430 => en-receipt-page-style.css
     $styles = [
         '/\/check-it\/en/' => 'en-check-it',
         '/\/check-it/' => 'ar-check-it',
