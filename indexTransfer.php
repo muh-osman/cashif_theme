@@ -1,6 +1,7 @@
 <?php get_header() ?>
 
 <body dir="rtl">
+    <?php wp_body_open(); ?>
 
     <style>
         body::after {

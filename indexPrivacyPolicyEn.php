@@ -1,6 +1,7 @@
 <?php get_header() ?>
 
 <body dir="ltr">
+    <?php wp_body_open(); ?>
 
     <header dir="ltr">
         <div class="image-box">

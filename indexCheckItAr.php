@@ -1,6 +1,7 @@
 <?php get_header() ?>
 
 <body>
+    <?php wp_body_open(); ?>
 
     <!-- Start Banner -->
     <button style="display: none;" id="bannarBtn" onclick="openBannar()">
